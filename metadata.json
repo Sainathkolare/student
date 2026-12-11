@@ -1,0 +1,6 @@
+{
+  "name": "My Student Dashboard",
+  "description": "A modern blue-and-white Student Task Manager for organizing coursework across Java, Python, Mathematics, DSA, and Physics with local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
